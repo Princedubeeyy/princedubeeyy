@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi 👋, I'm Prince Dubey
 
-<!--
-**Princedubeeyy/princedubeeyy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎉 About Me
+* 🎓 B.Tech CSE Student at **ABES Engineering College, Ghaziabad**
+* 💻 Currently in **Second Year**
+* 🌟 First Year SGPA: **8.2**
+* 🚀 Passionate about **C++, Data Structures & Algorithms, and Full Stack Web Development**
+* 🌱 Currently learning **React, Node.js, Express.js, MongoDB, and DSA**
+* 🎯 Goal: **Crack top software engineering internships and placements.**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+### Programming Languages
+* C++
+* C
+* JavaScript
+* HTML
+* CSS
+
+### Technologies
+* React.js
+* Node.js
+* Express.js
+* MongoDB
+* Git & GitHub
+
+---
+
+## 📊 Coding Profiles
+* 🔹 **LeetCode:** https://leetcode.com/u/Princexdubey/
+* 🔹 **CodeChef:** https://www.codechef.com/users/prince_dubeeyy
+
+---
+
+## 📚 Currently Learning
+* Data Structures & Algorithms
+* Object-Oriented Programming (OOP)
+* Full Stack Web Development
+* System Design Basics
+
+---
+
+## 🎯 2026 Goals
+* ✅ Solve 500+ DSA Problems
+* ✅ Build 10+ Full Stack Projects
+* ✅ Achieve 4★ on CodeChef
+* ✅ Improve LeetCode Rating
+* ✅ Secure a Software Engineering Internship
+
+---
+
+## 📈 GitHub Stats
+
+https://github.com/Princedubeeyy
+
+---
+
+## 🔥 GitHub Streak
+
+https://github.com/Princedubeeyy
+---
+
+## 💡 Quote
+
+> "Consistency beats talent when talent doesn't work hard."
+
+---
+
+## 🤝 Let's Connect
+⭐ If you like my projects, don't forget to star the repositories!
